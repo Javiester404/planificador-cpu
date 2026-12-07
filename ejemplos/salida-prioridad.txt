@@ -1,0 +1,30 @@
+Ingrese el número de procesos: 
+Proceso 1
+Nombre: Ráfaga CPU: Tiempo de llegada: Prioridad: 
+Proceso 2
+Nombre: Ráfaga CPU: Tiempo de llegada: Prioridad: 
+Proceso 3
+Nombre: Ráfaga CPU: Tiempo de llegada: Prioridad: 
+Proceso 4
+Nombre: Ráfaga CPU: Tiempo de llegada: Prioridad: 
+--- DIAGRAMA DE GANTT ---
+| P1 | P2 | P4 | P3 |
+0	6	14	17	24
+
+TIEMPO DE ESPERA
+P1 = (0-0) = 0
+P2 = (6-1) = 5
+P3 = (17-2) = 15
+P4 = (14-3) = 11
+
+TIEMPO DE RETORNO
+P1 = 6
+P2 = 14
+P3 = 24
+P4 = 17
+
+TIEMPO MEDIO DE ESPERA
+TEM = (31.0)/4 = 7.75
+
+TIEMPO DE RETORNO MEDIO
+TRM = (61.0)/4 = 15.25

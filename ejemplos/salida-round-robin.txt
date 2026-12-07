@@ -1,0 +1,40 @@
+Ingrese el número de procesos: 
+Proceso 1
+Nombre: Ráfaga CPU: Tiempo de llegada: Prioridad: 
+Proceso 2
+Nombre: Ráfaga CPU: Tiempo de llegada: Prioridad: 
+Proceso 3
+Nombre: Ráfaga CPU: Tiempo de llegada: Prioridad: 
+Proceso 4
+Nombre: Ráfaga CPU: Tiempo de llegada: Prioridad: 
+Ingrese el valor del quantum (q): 
+---------------- ROUND ROBIN ----------------
+Trabajo   Ráfaga      Tiempo Llegada    Prioridad   
+P1        6           0                 3           
+P2        8           1                 1           
+P3        7           2                 4           
+P4        3           3                 2           
+
+q = 4 ut
+
+--- DIAGRAMA DE GANTT ---
+| P1 | P2 | P3 | P4 | P1 | P2 | P3 |
+0	4	8	12	15	17	21	24
+
+TIEMPO DE ESPERA
+P1 = 11
+P2 = 12
+P3 = 15
+P4 = 9
+
+TIEMPO DE RETORNO
+P1 = 17
+P2 = 21
+P3 = 24
+P4 = 15
+
+TIEMPO MEDIO DE ESPERA
+TEM = (47.0)/4 = 11.75
+
+TIEMPO DE RETORNO MEDIO
+TRM = (77.0)/4 = 19.25
