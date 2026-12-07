@@ -23,7 +23,7 @@ Detalles de la implementación:
 - Round Robin usa `Queue<Proceso>` (`LinkedList`) y registra cada turno como un bloque del Gantt, así que un mismo proceso puede aparecer varias veces.
 - Fórmulas usadas:
   - **Espera** = instante en que empieza a ejecutarse − llegada (en Round Robin: fin − llegada − ráfaga, para sumar todos los ratos en cola).
-  - **Retorno** = instante en que el proceso termina.
+  - **Retorno** = instante en que termina − llegada (tiempo total que el proceso pasa en el sistema). Siempre se cumple retorno = espera + ráfaga.
 
 ## Comparación con el mismo conjunto de procesos
 
@@ -58,9 +58,9 @@ Round Robin con quantum `q = 4`.
 
 | Algoritmo | Espera promedio | Retorno promedio |
 |---|---|---|
-| SJF | **6.25** | **13.75** |
-| Prioridad | 7.75 | 15.25 |
-| Round Robin (q = 4) | 11.75 | 19.25 |
+| SJF | **6.25** | **12.25** |
+| Prioridad | 7.75 | 13.75 |
+| Round Robin (q = 4) | 11.75 | 17.75 |
 
 **Qué muestra la comparación:** SJF da el menor tiempo de espera promedio porque atiende primero los trabajos cortos. Round Robin espera más en promedio, pero ningún proceso se queda mucho tiempo sin CPU, que es lo que importa en sistemas interactivos. Prioridad favorece a los procesos importantes (P2 y P4), aunque un proceso de prioridad baja como P3 puede quedar al final.
 

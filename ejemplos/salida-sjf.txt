@@ -25,10 +25,10 @@ P3 = (9 - 2) = 7
 P4 = (6 - 3) = 3
 
 TIEMPO DE RETORNO:
-P1 = 6
-P2 = 24
-P3 = 16
-P4 = 9
+P1 = (6 - 0) = 6
+P2 = (24 - 1) = 23
+P3 = (16 - 2) = 14
+P4 = (9 - 3) = 6
 
 TIEMPO MEDIO DE ESPERA: 6.25
-TIEMPO MEDIO DE RETORNO: 13.75
+TIEMPO MEDIO DE RETORNO: 12.25

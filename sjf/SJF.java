@@ -68,7 +68,7 @@ public class SJF {
             seleccionado.fin = seleccionado.inicio + seleccionado.rafaga;
             seleccionado.espera = seleccionado.inicio - seleccionado.llegada;
 
-            seleccionado.retorno = seleccionado.fin;
+            seleccionado.retorno = seleccionado.fin - seleccionado.llegada; // retorno = fin - llegada
 
             tiempoActual = seleccionado.fin;
             seleccionado.terminado = true;
@@ -109,7 +109,7 @@ public class SJF {
         System.out.println("\nTIEMPO DE RETORNO:");
         double totalRetorno = 0;
         for (Proceso p : procesos) {
-            System.out.println(p.nombre + " = " + p.retorno);
+            System.out.println(p.nombre + " = (" + p.fin + " - " + p.llegada + ") = " + p.retorno);
             totalRetorno += p.retorno;
         }
 

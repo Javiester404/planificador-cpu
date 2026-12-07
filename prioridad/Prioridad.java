@@ -81,7 +81,7 @@ public class Prioridad {
             actual.inicio = tiempoActual;
             actual.fin = tiempoActual + actual.rafaga;
             actual.espera = actual.inicio - actual.llegada;
-            actual.retorno = actual.fin;
+            actual.retorno = actual.fin - actual.llegada; // retorno = fin - llegada
 
             tiempoActual = actual.fin;
             actual.completado = true;
@@ -110,7 +110,7 @@ public class Prioridad {
 
         System.out.println("\nTIEMPO DE RETORNO");
         for (Proceso p : procesos) {
-            System.out.println(p.nombre + " = " + p.retorno);
+            System.out.println(p.nombre + " = (" + p.fin + " - " + p.llegada + ") = " + p.retorno);
             totalRetorno += p.retorno;
         }
 

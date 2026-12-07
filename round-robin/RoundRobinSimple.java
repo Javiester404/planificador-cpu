@@ -134,7 +134,7 @@ public class RoundRobinSimple {
                 cola.add(actual);
             } else {
                 actual.fin = tiempoActual;
-                actual.retorno = actual.fin;
+                actual.retorno = actual.fin - actual.llegada; // retorno = fin - llegada
                 completados++;
             }
         }
@@ -183,7 +183,7 @@ public class RoundRobinSimple {
         // Tiempo de retorno
         System.out.println("\nTIEMPO DE RETORNO");
         for (Proceso p : procesos) {
-            System.out.println(p.nombre + " = " + p.retorno);
+            System.out.println(p.nombre + " = (" + p.fin + " - " + p.llegada + ") = " + p.retorno);
         }
 
         // Promedios
